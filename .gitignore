@@ -15,6 +15,9 @@
 /database/database.sqlite
 /node_modules
 /public/build
+/public/css/filament
+/public/fonts/filament
+/public/js/filament
 /public/hot
 /public/storage
 /storage/*.key

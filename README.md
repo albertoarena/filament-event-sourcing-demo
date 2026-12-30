@@ -35,6 +35,9 @@ php artisan migrate --seed
 php artisan serve
 ```
 
+`composer install` also publishes Filament's assets (`php artisan filament:upgrade`), so they are not
+committed to the repository.
+
 Then open the admin panel at `/admin`, sign in with the seeded credentials below, and explore the
 `Posts` resource and the `Stored Events` browser.
 
