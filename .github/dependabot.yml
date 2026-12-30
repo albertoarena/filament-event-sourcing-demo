@@ -1,0 +1,29 @@
+version: 2
+updates:
+  # Workflow actions. Minor and patch bumps share one PR; majors open on
+  # their own.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    groups:
+      github-actions-minor-patch:
+        update-types:
+          - minor
+          - patch
+
+  # Composer dependencies (runtime and dev). Minor and patch bumps share one
+  # PR; majors open on their own.
+  - package-ecosystem: composer
+    directory: /
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    groups:
+      composer-minor-patch:
+        update-types:
+          - minor
+          - patch
